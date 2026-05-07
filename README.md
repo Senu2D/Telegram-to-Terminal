@@ -46,10 +46,10 @@ This system reads trading instructions from a Telegram channel, parses the signa
 
 From this local path:
 
-`D:\telegram to terminal bot\telegram-mt5-robot`
+`D:\telegram to terminal bot`
 
 ```powershell
-cd "D:\telegram to terminal bot\telegram-mt5-robot"
+cd "D:\telegram to terminal bot"
 .\.venv_clean\Scripts\Activate.ps1
 ```
 
@@ -70,7 +70,7 @@ This project uses local credentials from `.env`.
 
 Current project `.env` path:
 
-`D:\telegram to terminal bot\telegram-mt5-robot\.env`
+`D:\telegram to terminal bot\.env`
 
 Use this structure:
 
@@ -79,7 +79,7 @@ Use this structure:
 TELEGRAM_API_ID=12345678
 TELEGRAM_API_HASH=your_telegram_api_hash
 TELEGRAM_PHONE=+94xxxxxxxxx
-TELEGRAM_SESSION_PATH=D:\telegram to terminal bot\telegram-mt5-robot\data\sessions\telegram_user
+TELEGRAM_SESSION_PATH=D:\telegram to terminal bot\data\sessions\telegram_user
 TELEGRAM_SOURCE_CHANNEL=@your_channel_or_id
 
 # MetaTrader 5
@@ -92,7 +92,7 @@ DEFAULT_LOT_SIZE=0.01
 # Application
 APP_ENV=local
 APP_MODE=dry_run
-DATABASE_PATH=D:\telegram to terminal bot\telegram-mt5-robot\data\robot.db
+DATABASE_PATH=D:\telegram to terminal bot\data\robot.db
 LOG_LEVEL=INFO
 ALLOWED_SYMBOLS=EURUSD,XAUUSD,GBPUSD
 MAX_TRADES_PER_DAY=10
@@ -199,11 +199,11 @@ powershell -ExecutionPolicy Bypass -File .\build\build_desktop_exe.ps1
 
 EXE output:
 
-`D:\telegram to terminal bot\telegram-mt5-robot\dist\TelegramMt5Robot\TelegramMt5Robot.exe`
+`D:\telegram to terminal bot\dist\TelegramMt5Robot\TelegramMt5Robot.exe`
 
 Distribute the whole folder:
 
-`D:\telegram to terminal bot\telegram-mt5-robot\dist\TelegramMt5Robot`
+`D:\telegram to terminal bot\dist\TelegramMt5Robot`
 
 ## Important Runtime Files
 

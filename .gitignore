@@ -3,6 +3,7 @@
 .venv_local/
 __pycache__/
 *.pyc
+.pytest_cache/
 .env
 data/logs/*.log
 data/sessions/*
@@ -11,3 +12,7 @@ data/*.db
 data/runtime/
 data/pytest_tmp/
 data/tmp*/
+build/
+dist/
+*.spec
+telegram-mt5-robot/
