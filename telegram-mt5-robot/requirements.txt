@@ -1,0 +1,7 @@
+MetaTrader5
+Telethon
+python-dotenv
+pydantic
+loguru
+pytest
+pyinstaller

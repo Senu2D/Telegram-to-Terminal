@@ -1,0 +1,13 @@
+.venv/
+.venv_clean/
+.venv_local/
+__pycache__/
+*.pyc
+.env
+data/logs/*.log
+data/sessions/*
+!data/sessions/.gitkeep
+data/*.db
+data/runtime/
+data/pytest_tmp/
+data/tmp*/

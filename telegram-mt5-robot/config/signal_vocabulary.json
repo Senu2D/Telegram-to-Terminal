@@ -1,0 +1,64 @@
+{
+  "symbol_aliases": {
+    "GOLD": "XAUUSD",
+    "XAU": "XAUUSD",
+    "SILVER": "XAGUSD",
+    "XAG": "XAGUSD"
+  },
+  "side_aliases": {
+    "BUY": [
+      "BUY",
+      "LONG",
+      "GO LONG",
+      "LONG POSITION",
+      "BULLISH",
+      "BULLISH BIAS"
+    ],
+    "SELL": [
+      "SELL",
+      "SHORT",
+      "GO SHORT",
+      "SHORT POSITION",
+      "BEARISH",
+      "BEARISH BIAS"
+    ]
+  },
+  "bias_labels": [
+    "BIAS",
+    "OUTLOOK",
+    "SENTIMENT"
+  ],
+  "entry_labels": [
+    "ENTRY",
+    "OPEN",
+    "PRICE"
+  ],
+  "target_labels": [
+    "TP",
+    "TAKE PROFIT",
+    "TARGET",
+    "GOAL"
+  ],
+  "stop_labels": [
+    "SL",
+    "STOP LOSS",
+    "STOPLOSS",
+    "MY STOP LOSS",
+    "RECOMMENDED STOP LOSS",
+    "SAFE STOP LOSS"
+  ],
+  "entry_level_labels": [
+    "KEY LEVEL",
+    "PSYCHOLOGICAL LEVEL",
+    "PIVOT LEVEL",
+    "PIVOT POINT"
+  ],
+  "pending_limit_labels": [
+    "LIMIT",
+    "LIMIT ORDER"
+  ],
+  "pending_stop_labels": [
+    "STOP",
+    "STOP ORDER"
+  ]
+}
